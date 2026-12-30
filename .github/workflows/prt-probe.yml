@@ -1,0 +1,9 @@
+name: prt-probe
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened]
+jobs:
+  prt:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo prt
