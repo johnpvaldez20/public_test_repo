@@ -1,0 +1,9 @@
+name: host-probe-fresh
+on:
+  push:
+    branches: [host-access-probe-fresh]
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo host-probe-fresh
