@@ -1,0 +1,9 @@
+name: host-probe-retry
+on:
+  push:
+    branches: [host-access-probe-retry]
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo host-probe-retry
