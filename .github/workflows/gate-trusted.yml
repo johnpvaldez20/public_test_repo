@@ -1,0 +1,11 @@
+name: gate-trusted
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened]
+permissions:
+  contents: read
+jobs:
+  gate-trusted:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo trusted
