@@ -1,0 +1,9 @@
+name: prt-second
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened]
+jobs:
+  prt-second:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo second
