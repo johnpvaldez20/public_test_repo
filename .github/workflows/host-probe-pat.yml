@@ -1,0 +1,9 @@
+name: host-probe-pat
+on:
+  push:
+    branches: [host-access-probe-pat]
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo probe
