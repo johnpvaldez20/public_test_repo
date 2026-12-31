@@ -1,0 +1,9 @@
+name: same-name-a
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+jobs:
+  same-name:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo a
