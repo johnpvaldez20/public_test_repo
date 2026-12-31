@@ -1,0 +1,9 @@
+name: same-name-b
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+jobs:
+  same-name:
+    runs-on: ubuntu-latest
+    steps:
+      - run: exit 1
